@@ -1,0 +1,10 @@
+$brand: #3b6cff;
+$space: 8px;
+$radius: 12px;
+$shadow-md: 0 4px 12px #0003;
+
+
+@mixin card($pad: $space * 3) {
+    padding: $pad;
+    border-radius: var(--radius, #{$radius});
+}
