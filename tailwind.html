@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TechStudio — Tailwind</title>
+
+  
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+  
+
+ 
+  <style type="text/tailwindcss">
+    @theme {
+      --color-brand: black;
+      --radius-card: 16px;
+    }
+   
+  </style>
+
+
+  <style>
+    @keyframes pulse-soft {
+      0%, 100% { 
+        transform: scale(1); 
+    }
+      50%      { 
+        transform: scale(1.05); 
+    }
+    }
+  </style>
+</head>
+
+<body class="bg-gray-900 text-gray-50 font-sans leading-normal p-4">
+
+  <div class="mx-auto max-w-6xl flex flex-col gap-5">
+
+    
+    <header class="flex flex-col gap-4 rounded-card bg-gray-800 p-4 shadow-md md:flex-row md:items-center md:justify-between md:px-6">
+
+      <div class="text-2xl font-extrabold text-brand">
+        TechStudio
+      </div>
+
+      <nav class="flex flex-col gap-2 md:flex-row md:gap-5">
+        <a href="#hero" class="rounded font-semibold text-brand transition hover:text-white focus:outline-none focus:ring-4 focus:ring-brand/50">მთავარი</a>
+
+        <a href="#packages" class="rounded font-semibold text-brand transition hover:text-white focus:outline-none focus:ring-4 focus:ring-brand/50">პაკეტები</a>
+
+        <a href="#buttons" class="rounded font-semibold text-brand transition hover:text-white focus:outline-none focus:ring-4 focus:ring-brand/50">ღილაკები</a>
+
+        <a href="#contact" class="rounded font-semibold text-brand transition hover:text-white focus:outline-none focus:ring-4 focus:ring-brand/50">კონტაქტი</a>
+      </nav>
+    </header>
+
+    
+    <section id="hero" class="rounded-card bg-linear-to-br from-blue-700 to-brand px-6 py-12 text-center shadow-md">
+
+      <h1 class="mb-2 text-3xl font-bold md:text-4xl">ციფრული სერვისები</h1>
+
+      <p class="mb-6 text-blue-100">აირჩიეთ თქვენზე მორგებული პაკეტი</p>
+
+      <a href="#packages"
+         class="inline-block rounded-xl bg-white px-6 py-3 font-bold text-gray-900 transition
+                hover:-translate-y-1 hover:bg-gray-200
+                focus:outline-none focus:ring-4 focus:ring-white/60">
+        ნახვა
+      </a>
+    </section>
+
+   
+    <aside class="hidden rounded-card border-l-4 border-brand bg-gray-700 p-4 text-sm md:block">
+      <strong class="block">აქცია</strong>
+      3-თვიან პაკეტზე მოქმედებს 20%-იანი ფასდაკლება!
+    </aside>
+
+   
+    <section id="packages" class="rounded-card bg-gray-800 p-4 shadow-md md:p-6">
+
+      <h2 class="mb-4 text-2xl font-bold">პოპულარული პაკეტები</h2>
+
+      <div class="grid grid-cols-1 gap-4 md:grid-cols-2 lg:grid-cols-3">
+
+        <a href="#buttons"
+           class="group block rounded-card border border-brand bg-gray-700 p-4 shadow-md transition
+                  focus:outline-none focus:ring-4 focus:ring-brand/50">
+          <span class="mb-2 inline-block animate-[pulse-soft_2s_ease-in-out_infinite] rounded-full bg-brand px-3 py-1 text-xs font-semibold motion-reduce:animate-none">მთავარი შეთავაზება</span>
+
+          <div class="mb-2 flex items-center justify-between gap-4">
+
+            <h3 class="text-lg font-bold transition group-hover:text-brand group-focus:text-brand">სპეციალური 3-თვიანი პაკეტი</h3>
+
+            <span class="transition group-hover:translate-x-1 group-focus:translate-x-1" aria-hidden="true">→</span>
+          </div>
+
+          <p class="mb-3 text-sm text-gray-400">მიიღეთ სრული წვდომა ყველა სერვისზე 20%-იანი ფასდაკლებით და პრიორიტეტული მხარდაჭერით.</p>
+          <div class="text-xl font-bold text-brand">
+            120 ₾
+        </div>
+        </a>
+
+        <a href="#buttons"
+           class="group block rounded-card border border-gray-700 bg-gray-800 p-4 shadow-md transition hover:border-brand
+                  focus:outline-none focus:ring-4 focus:ring-brand/50">
+          <span class="mb-2 inline-block rounded-full bg-amber-400 px-3 py-1 text-xs font-semibold text-gray-900">VIP</span>
+
+          <div class="mb-2 flex items-center justify-between gap-4">
+            <h3 class="text-lg font-bold transition group-hover:text-brand group-focus:text-brand">VIP პაკეტი (6 თვე)</h3>
+
+            <span class="transition group-hover:translate-x-1 group-focus:translate-x-1" aria-hidden="true">→</span>
+
+          </div>
+
+          <p class="mb-3 text-sm text-gray-400">პერსონალური მენეჯერი, 24/7 კონსულტაცია, ექსკლუზიური მასალები და ინდივიდუალური გეგმის შედგენა.</p>
+          <div class="text-xl font-bold text-brand">
+            250 ₾
+        </div>
+        </a>
+
+        <a href="#buttons"
+           class="group block rounded-card border border-gray-700 bg-gray-800 p-4 shadow-md transition hover:border-brand
+                  focus:outline-none focus:ring-4 focus:ring-brand/50">
+          <div class="mb-2 flex items-center justify-between gap-4">
+            <h3 class="text-lg font-bold transition group-hover:text-brand group-focus:text-brand">საბაზო პაკეტი</h3>
+
+            <span class="transition group-hover:translate-x-1 group-focus:translate-x-1" aria-hidden="true">→</span>
+          </div>
+
+          <p class="mb-3 text-sm text-gray-400">იდეალურია დამწყებთათვის 1 თვის ვადით.</p>
+          <div class="text-xl font-bold text-brand">
+            50 ₾
+        </div>
+        </a>
+
+        <a href="#buttons"
+           class="group block rounded-card border border-gray-700 bg-gray-800 p-4 shadow-md transition hover:border-brand
+                  focus:outline-none focus:ring-4 focus:ring-brand/50">
+          <div class="mb-2 flex items-center justify-between gap-4">
+            <h3 class="text-lg font-bold transition group-hover:text-brand group-focus:text-brand">სტანდარტ პაკეტი</h3>
+
+            <span class="transition group-hover:translate-x-1 group-focus:translate-x-1" aria-hidden="true">→</span>
+          </div>
+          <p class="mb-3 text-sm text-gray-400">ოპტიმალური არჩევანი 2 თვიანი სტაბილური პროგრესისთვის.</p>
+          <div class="text-xl font-bold text-brand">
+            90 ₾
+        </div>
+        </a>
+
+        <a href="#buttons"
+           class="group block rounded-card border border-gray-700 bg-gray-800 p-4 shadow-md transition hover:border-brand
+                  focus:outline-none focus:ring-4 focus:ring-brand/50">
+          <div class="mb-2 flex items-center justify-between gap-4">
+            <h3 class="text-lg font-bold transition group-hover:text-brand group-focus:text-brand">კორპორატიული</h3>
+            <span class="transition group-hover:translate-x-1 group-focus:translate-x-1" aria-hidden="true">→</span>
+          </div>
+
+          <p class="mb-3 text-sm text-gray-400">სპეციალური პირობები გუნდებისა და კომპანიებისთვის.</p>
+
+          <div class="text-xl font-bold text-brand">
+            400 ₾
+        </div>
+        </a>
+
+      </div>
+    </section>
+
+   
+    <section id="buttons" class="rounded-card bg-gray-800 p-4 shadow-md md:p-6">
+
+      <h2 class="mb-4 text-2xl font-bold">ღილაკების მდგომარეობები</h2>
+
+      <div class="flex flex-col gap-3 sm:flex-row">
+        <button type="button"
+                class="rounded-lg bg-brand px-5 py-3 font-semibold text-white transition
+                       hover:bg-brand/80
+                       focus:outline-none focus:ring-4 focus:ring-brand/50
+                       disabled:cursor-not-allowed disabled:opacity-50 disabled:hover:bg-brand">
+          გაგზავნა
+        </button>
+
+        <button type="button" disabled
+                class="rounded-lg bg-brand px-5 py-3 font-semibold text-white transition
+                       hover:bg-brand/80
+                       focus:outline-none focus:ring-4 focus:ring-brand/50
+                       disabled:cursor-not-allowed disabled:opacity-50 disabled:hover:bg-brand">
+          გაგზავნა (გამორთული)
+        </button>
+      </div>
+    </section>
+
+    <footer id="contact" class="rounded-card bg-gray-800 p-4 text-center text-sm text-gray-400 shadow-md">
+
+      <p>© 2026 TechStudio — ყველა უფლება დაცულია.</p>
+    </footer>
+
+  </div>
+</body>
+</html>
